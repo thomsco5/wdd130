@@ -122,19 +122,19 @@ footer {
     width: 30px;
     height: auto;
 }
-.company info {
+.company-info {
     text-align: center;
     margin: 24px 0;
 }
-.company info address {
+.company-info address {
     font-style: normal;
     margin-top: 8px;
 }
-.company info p {
+.company-info p {
     margin: 2px 0;
     padding: 0;
 }
-.contact grid {
+.contact-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 24px;
@@ -152,7 +152,7 @@ form {
     flex-direction: column;
     gap: 12px;
 }
-.form row {
+.form-row {
     display: grid;
     grid-template-columns: 110px 1fr;
     align-items: center;
@@ -198,18 +198,18 @@ button[type="submit"]:hover {
 .employees h2 {
     margin-bottom: 16px;
 }
-.employees-profiles {
+.employee-profiles {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 16px;
 }
 .adventures figure,
-.employees-profiles figure {
+.employee-profiles figure {
     margin: 0;
     text-align: center;
 }
 .adventures img,
-.employees-profiles img {
+.employee-profiles img {
     width: 100%;
     height: auto;
 }
