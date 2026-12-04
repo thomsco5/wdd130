@@ -213,3 +213,8 @@ button[type="submit"]:hover {
     width: 100%;
     height: auto;
 }
+.employee-profiles img {
+    height: 200px;
+    object-fit: cover;
+    object-position: top;
+}
