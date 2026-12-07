@@ -237,3 +237,28 @@ button[type="submit"]:hover {
     width: 100%;
     height: auto;
 }
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin: 2rem 0;
+}
+.trip-grid img {
+    width: 100%;
+    height: auto;
+}
+.trip-options table{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+}
+.trip-options th,
+.trip-options td {
+    border: 1px solid lightgray;
+    padding: 1rem;
+    text-align: left;
+}
+.trip-options thead {
+    background-color: var(--primary-color);
+    color: white;
+}
